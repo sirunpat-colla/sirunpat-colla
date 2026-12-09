@@ -33,6 +33,6 @@ SignLearn and my portfolio site were written with an AI coding agent (Claude Cod
 
 ## Contact
 
-[sirunpatfn@gmail.com](mailto:sirunpatfn@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sirunpat-boonma-97060b454/)
+[sirunpatfn@gmail.com](mailto:sirunpatfn@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sirunpat-boonma/)
 
 README ของแต่ละโปรเจกต์เขียนเป็นภาษาไทย
