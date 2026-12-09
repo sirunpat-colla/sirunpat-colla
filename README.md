@@ -13,7 +13,7 @@ Portfolio: https://sirunpat-colla.github.io
 | [SignLearn](https://github.com/sirunpat-colla/Project-Signlearn) | Video platform for deaf and hard-of-hearing viewers. Several AI models write Thai captions and match sign gestures, and a person makes the final call. More than 5,000 automated tests. Team project. | Next.js, Express, PostgreSQL, Prisma, Docker Compose, pnpm |
 | [TableNow](https://github.com/sirunpat-colla/Project-TableNow) | Restaurant table booking. Customers pick a table from the real floor plan, owners draw the plan, and the system prevents double bookings. Team project, course CPE204. | PHP, MySQL, JavaScript, Apache |
 | [AI Lucent](https://github.com/sirunpat-colla/Project-AI-Lucent) | Chest X-ray demo that compares DenseNet-121 with ConvNeXt-Tiny and shows Grad-CAM heatmaps. For education only, not a diagnostic tool. Team project. | Python, FastAPI, PyTorch |
-| [Tendonix](https://github.com/nottoio555/Tendonix) | Tracks recovery after knee surgery by measuring the knee angle with the camera. Pair project, course CPE121. | React, TensorFlow.js, Firebase |
+| [Tendonix](https://github.com/nottoio555/Tendonix) | Tracks recovery after knee surgery by measuring the knee angle with the camera. Team project (5 people), course CPE121. | React, TensorFlow.js, Firebase |
 | [ML service](https://github.com/sirunpat-colla/CPE312-ml-service) | A house-price model served over HTTP by Flask inside a Docker image. Course CPE312. | Flask, Docker, scikit-learn |
 
 SignLearn and my portfolio site were written with an AI coding agent (Claude Code) under my direction and approval. SignLearn is not deployed to a real server and has not had a penetration test; each repository says what it does not do.
